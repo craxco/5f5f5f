@@ -1,0 +1,16 @@
+{
+  "name": "Harcama Takip",
+  "short_name": "Harcama",
+  "description": "Aylık bütçe ve harcama kısıtlayıcı",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1f8a5b",
+  "background_color": "#f2f4f8",
+  "icons": [
+    { "src": "pwa-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pwa-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "pwa-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
